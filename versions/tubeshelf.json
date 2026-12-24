@@ -1,0 +1,11 @@
+{
+  "version": "2.1",
+  "build": 8,
+  "url": "https://leochevrier.fr/downloads/tubeshelf/Tubeshelf-2.1.zip",
+  "sha256": "c8355073a951c7a8553e4247f35e662545f693cdda072c9c6475230ee712cd26",
+  "download": "https://leochevrier.fr/downloads/tubeshelf/Tubeshelf-2.1.dmg",
+  "downloadSize": 24270055,
+  "minimumSystem": "26.0",
+  "date": "2026-12-24",
+  "page": "https://leochevrier.fr/lab/tubeshelf"
+}
