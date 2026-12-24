@@ -1,0 +1,11 @@
+{
+  "version": "5.4.1",
+  "build": 56,
+  "url": "https://leochevrier.fr/downloads/framelo/Framelo-5.4.1.zip",
+  "sha256": "744ad4de3e79b284540eeaedbf076af279e61d1931c309db61a2ed5504d4e29e",
+  "download": "https://leochevrier.fr/downloads/framelo/Framelo-5.4.1.dmg",
+  "downloadSize": 20846362,
+  "minimumSystem": "14.0",
+  "date": "2026-12-24",
+  "page": "https://leochevrier.fr/lab/framelo"
+}
