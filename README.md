@@ -50,7 +50,7 @@
 
 <img src="images/en.svg" height="16" alt="EN"> A clean menu bar. Your icons tuck away behind a button, your exports stay in sight. [Learn more](https://leochevrier.fr/lab/nexbar?lang=en)
 
-<p><a href="https://github.com/leochevrier/le-lab/releases/download/nexbar-2.19.1/NexBar-2.19.1.dmg"><img src="images/telecharger.svg" height="40" alt="Télécharger NexBar · Download NexBar"></a><br><sub>2 Mo / MB · macOS 26+ · Puce Apple / Apple chip</sub></p>
+<p><a href="https://github.com/leochevrier/le-lab/releases/download/nexbar-2.20.0/NexBar-2.20.0.dmg"><img src="images/telecharger.svg" height="40" alt="Télécharger NexBar · Download NexBar"></a><br><sub>2 Mo / MB · macOS 26+ · Puce Apple / Apple chip</sub></p>
 
 <br>
 

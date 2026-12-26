@@ -1,10 +1,10 @@
 {
-  "version": "2.19.1",
-  "build": 32,
-  "url": "https://leochevrier.fr/downloads/nexbar/NexBar-2.19.1.zip",
-  "sha256": "9a93062be5ff97bf5096159a4440193821c5ee6c5ee5600776a28e1c2ecf1efa",
-  "download": "https://leochevrier.fr/downloads/nexbar/NexBar-2.19.1.dmg",
-  "downloadSize": 1792647,
+  "version": "2.20.0",
+  "build": 33,
+  "url": "https://leochevrier.fr/downloads/nexbar/NexBar-2.20.0.zip",
+  "sha256": "ef67061b1a7897ed4092f0b8689fc5ba93ad63fa2af2d328198224dd41556102",
+  "download": "https://leochevrier.fr/downloads/nexbar/NexBar-2.20.0.dmg",
+  "downloadSize": 1805696,
   "minimumSystem": "26.0",
   "date": "2026-12-26",
   "page": "https://leochevrier.fr/lab/nexbar"
