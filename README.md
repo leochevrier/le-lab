@@ -33,7 +33,7 @@
 
 <img src="images/fr.svg" height="16" alt="FR"> Colle un lien, garde la vidéo ou seulement le son. Tu choisis la qualité, et même le passage. [En savoir plus](https://leochevrier.fr/lab/snip)
 
-<img src="images/en.svg" height="16" alt="EN"> Paste a link, keep the video or just the sound. You choose the quality, and even the exact clip. <em>In French only for now.</em> [Learn more](https://leochevrier.fr/lab/snip?lang=en)
+<img src="images/en.svg" height="16" alt="EN"> Paste a link, keep the video or just the sound. You choose the quality, and even the exact clip. [Learn more](https://leochevrier.fr/lab/snip?lang=en)
 
 <p><a href="https://github.com/leochevrier/le-lab/releases/download/snip-4.3/Snip-4.3.dmg"><img src="images/telecharger.svg" height="40" alt="Télécharger Snip · Download Snip"></a><br><sub>32 Mo / MB · macOS 15+ · Puce Apple / Apple chip</sub></p>
 
