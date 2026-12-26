@@ -101,6 +101,21 @@
 
 <br>
 
+<p><a name="lc-fx-pro"></a><a href="https://github.com/leochevrier/le-lab#lc-fx-pro">
+<picture>
+<source media="(max-width: 600px)" srcset="images/apps/lc-fx-pro.webp">
+<img src="images/apps/lc-fx-pro-large.webp" width="100%" alt="LC FX Pro">
+</picture>
+</a></p>
+
+<img src="images/fr.svg" height="16" alt="FR"> 18 effets pour donner du caractère à tes plans : contour lumineux, nouvel éclairage, rendu imprimé, papier découpé.
+
+<img src="images/en.svg" height="16" alt="EN"> 18 effects to give your shots character: glowing outlines, relighting, print looks and paper cut-outs.
+
+<p><a href="https://github.com/leochevrier/le-lab/releases/download/lc-fx-pro-2.6/LC-FX-Pro-2.6.pkg"><img src="images/telecharger.svg" height="40" alt="Télécharger LC FX Pro · Download LC FX Pro"></a><br><sub>31 Mo / MB · macOS 14+ · Puce Apple / Apple chip · Final Cut Pro</sub></p>
+
+<br>
+
 ## La première ouverture · First launch
 
 <img src="images/fr.svg" height="16" alt="FR"> macOS bloque l’application ou l’installateur du plugin la première fois : c’est normal, ils ne viennent pas de l’App Store.
