@@ -3,9 +3,11 @@
 <img src="images/banniere.svg" width="100%" alt="Le Lab de Léo Chevrier. Pensé pour mes projets. Partagé pour les tiens. Made for my projects. Shared for yours.">
 </picture></p>
 
-<img src="images/fr.svg" height="16" alt="FR"> Je suis Léo, vidéaste en Alsace. Ici, tu trouves les applications Mac et les effets que j’ai créés, pour la vidéo et pour tous les jours. Ils sont gratuits.
+<img src="images/fr.svg" height="16" alt="FR"> Je suis Léo, vidéaste en Alsace. Ici, tu trouves les applications et les plugins Mac que j’ai créés, pour la vidéo et pour tous les jours. Ils sont gratuits.
 
-<img src="images/en.svg" height="16" alt="EN"> I’m Léo, a videographer in Alsace, France. Here are the Mac apps and effects I made, for video and for every day. They’re free.
+<img src="images/en.svg" height="16" alt="EN"> I’m Léo, a videographer in Alsace, France. Here are the Mac apps and plugins I made, for video and for every day. They’re free.
+
+## Applications · Apps
 
 <p><a name="timeline-music"></a><a href="https://leochevrier.fr/lab/timeline-music">
 <picture>
@@ -82,6 +84,8 @@
 
 <br>
 
+## Plugins Final Cut Pro · Final Cut Pro plugins
+
 <p><a name="lc-transitions"></a><a href="https://leochevrier.fr/lab/lc-transitions">
 <picture>
 <source media="(max-width: 600px)" srcset="images/apps/lc-transitions.webp">
@@ -99,17 +103,17 @@
 
 ## La première ouverture · First launch
 
-<img src="images/fr.svg" height="16" alt="FR"> macOS bloque l’application la première fois : c’est normal, elle ne vient pas de l’App Store.
+<img src="images/fr.svg" height="16" alt="FR"> macOS bloque l’application ou l’installateur du plugin la première fois : c’est normal, ils ne viennent pas de l’App Store.
 
-1. Ouvre-la, puis clique sur **Terminé**.
+1. Ouvre le fichier, puis clique sur **Terminé**.
 2. Va dans **Réglages Système › Confidentialité et sécurité**.
-3. Clique sur **Ouvrir quand même**. Ensuite, elle s’ouvre comme les autres.
+3. Clique sur **Ouvrir quand même**. Ensuite, il s’ouvre normalement.
 
-<img src="images/en.svg" height="16" alt="EN"> macOS blocks the app the first time. That’s normal: it doesn’t come from the App Store.
+<img src="images/en.svg" height="16" alt="EN"> macOS blocks the app or the plugin installer the first time. That’s normal: they don’t come from the App Store.
 
-1. Open it, then click **Done**.
+1. Open the file, then click **Done**.
 2. Go to **System Settings › Privacy & Security**.
-3. Click **Open Anyway**. After that, it opens like any other app.
+3. Click **Open Anyway**. After that, it opens normally.
 
 ## Ce que tu peux faire avec · What you can do with them
 
