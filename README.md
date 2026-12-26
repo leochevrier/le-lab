@@ -1,28 +1,124 @@
-# Le Lab de Léo Chevrier
+<p><picture>
+<source media="(max-width: 600px)" srcset="images/banniere-tel.svg">
+<img src="images/banniere.svg" width="100%" alt="Le Lab de Léo Chevrier. Pensé pour mes projets. Partagé pour les tiens. Made for my projects. Shared for yours.">
+</picture></p>
 
-Je suis Léo, vidéaste en Alsace. Ici, tu trouves les applications Mac et les effets que j’ai créés pour mes tournages et mes montages. Ils sont gratuits.
+<img src="images/fr.svg" height="16" alt="FR"> Je suis Léo, vidéaste en Alsace. Ici, tu trouves les applications Mac et les effets que j’ai créés, pour la vidéo et pour tous les jours. Ils sont gratuits.
 
-| | | Pour ton Mac | |
-|:-:|---|---|:-:|
-| <img src="images/snip.png" width="64" alt=""> | **Snip**<br>Colle un lien, garde la vidéo ou seulement le son, dans la qualité de ton choix. | Puce Apple<br>macOS 15 ou plus récent | [**Télécharger**](https://github.com/leochevrier/le-lab/releases/download/snip-4.2/Snip-4.2.dmg)<br>31 Mo |
-| <img src="images/tubeshelf.png" width="64" alt=""> | **Tubeshelf**<br>Programme tes vidéos sur YouTube, TikTok et Instagram, et range ta chaîne en playlists. | Puce Apple<br>macOS 26 ou plus récent | [**Télécharger**](https://github.com/leochevrier/le-lab/releases/download/tubeshelf-2.1/Tubeshelf-2.1.dmg)<br>24 Mo |
-| <img src="images/framelo.png" width="64" alt=""> | **Framelo**<br>Dessine ton plan de tournage vu de dessus, à la bonne échelle, puis sors un dossier PDF pour l’équipe. | Puce Apple ou Intel<br>macOS 14 ou plus récent | [**Télécharger**](https://github.com/leochevrier/le-lab/releases/download/framelo-5.4.1/Framelo-5.4.1.dmg)<br>21 Mo |
-| <img src="images/timeline-music.png" width="64" alt=""> | **Timeline Music**<br>Ta musique baisse quand ta timeline démarre, et revient quand tu t’arrêtes. | Puce Apple ou Intel<br>macOS 14 ou plus récent | [**Télécharger**](https://github.com/leochevrier/le-lab/releases/download/timeline-music-3.7.2/Timeline-Music-3.7.2.dmg)<br>3 Mo |
-| <img src="images/nexbar.png" width="64" alt=""> | **NexBar**<br>Une barre des menus nette : tes icônes se rangent derrière un bouton, tes exports restent sous les yeux. | Puce Apple<br>macOS 26 ou plus récent | [**Télécharger**](https://github.com/leochevrier/le-lab/releases/download/nexbar-2.19.1/NexBar-2.19.1.dmg)<br>2 Mo |
-| <img src="images/lc-transitions.svg" width="64" alt=""> | **LC Transitions**<br>11 transitions pour Final Cut Pro : zoom, glitch, papier, 3D… | Puce Apple<br>Final Cut Pro | [**Télécharger**](https://github.com/leochevrier/le-lab/releases/download/lc-transitions-2.5/LC-Transitions-2.5.pkg)<br>33 Mo |
+<img src="images/en.svg" height="16" alt="EN"> I’m Léo, a videographer in Alsace, France. Here are the Mac apps and effects I made, for video and for every day. They’re free.
 
-## La première ouverture
+<p><a name="timeline-music"></a><a href="https://leochevrier.fr/lab/timeline-music">
+<picture>
+<source media="(max-width: 600px)" srcset="images/apps/timeline-music.webp">
+<img src="images/apps/timeline-music-large.webp" width="100%" alt="Timeline Music">
+</picture>
+</a></p>
 
-macOS bloque l’application la première fois : c’est normal, elle ne vient pas de l’App Store.
+<img src="images/fr.svg" height="16" alt="FR"> Ta musique baisse quand ta timeline démarre. Elle retrouve son volume quand tu t’arrêtes. [En savoir plus](https://leochevrier.fr/lab/timeline-music)
+
+<img src="images/en.svg" height="16" alt="EN"> Your music dips when your timeline starts. It comes back up when you stop. [Learn more](https://leochevrier.fr/lab/timeline-music?lang=en)
+
+<p><a href="https://github.com/leochevrier/le-lab/releases/download/timeline-music-3.7.2/Timeline-Music-3.7.2.dmg"><img src="images/telecharger.svg" height="40" alt="Télécharger Timeline Music · Download Timeline Music"></a><br><sub>3 Mo / MB · macOS 14+ · Puce Apple ou Intel / Apple chip or Intel</sub></p>
+
+<br>
+
+<p><a name="snip"></a><a href="https://leochevrier.fr/lab/snip">
+<picture>
+<source media="(max-width: 600px)" srcset="images/apps/snip.webp">
+<img src="images/apps/snip-large.webp" width="100%" alt="Snip">
+</picture>
+</a></p>
+
+<img src="images/fr.svg" height="16" alt="FR"> Colle un lien, garde la vidéo ou seulement le son. Tu choisis la qualité, et même le passage. [En savoir plus](https://leochevrier.fr/lab/snip)
+
+<img src="images/en.svg" height="16" alt="EN"> Paste a link, keep the video or just the sound. You choose the quality, and even the exact clip. <em>In French only for now.</em> [Learn more](https://leochevrier.fr/lab/snip?lang=en)
+
+<p><a href="https://github.com/leochevrier/le-lab/releases/download/snip-4.2/Snip-4.2.dmg"><img src="images/telecharger.svg" height="40" alt="Télécharger Snip · Download Snip"></a><br><sub>31 Mo / MB · macOS 15+ · Puce Apple / Apple chip</sub></p>
+
+<br>
+
+<p><a name="nexbar"></a><a href="https://leochevrier.fr/lab/nexbar">
+<picture>
+<source media="(max-width: 600px)" srcset="images/apps/nexbar.webp">
+<img src="images/apps/nexbar-large.webp" width="100%" alt="NexBar">
+</picture>
+</a></p>
+
+<img src="images/fr.svg" height="16" alt="FR"> Une barre des menus nette. Tes icônes se rangent derrière un bouton, tes exports restent sous les yeux. [En savoir plus](https://leochevrier.fr/lab/nexbar)
+
+<img src="images/en.svg" height="16" alt="EN"> A clean menu bar. Your icons tuck away behind a button, your exports stay in sight. [Learn more](https://leochevrier.fr/lab/nexbar?lang=en)
+
+<p><a href="https://github.com/leochevrier/le-lab/releases/download/nexbar-2.19.1/NexBar-2.19.1.dmg"><img src="images/telecharger.svg" height="40" alt="Télécharger NexBar · Download NexBar"></a><br><sub>2 Mo / MB · macOS 26+ · Puce Apple / Apple chip</sub></p>
+
+<br>
+
+<p><a name="tubeshelf"></a><a href="https://leochevrier.fr/lab/tubeshelf">
+<picture>
+<source media="(max-width: 600px)" srcset="images/apps/tubeshelf.webp">
+<img src="images/apps/tubeshelf-large.webp" width="100%" alt="Tubeshelf">
+</picture>
+</a></p>
+
+<img src="images/fr.svg" height="16" alt="FR"> Programme tes vidéos sur YouTube, TikTok et Instagram, range ta chaîne et trouve de meilleurs titres. [En savoir plus](https://leochevrier.fr/lab/tubeshelf)
+
+<img src="images/en.svg" height="16" alt="EN"> Schedule your videos on YouTube, TikTok and Instagram, tidy your channel and find better titles. [Learn more](https://leochevrier.fr/lab/tubeshelf?lang=en)
+
+<p><a href="https://github.com/leochevrier/le-lab/releases/download/tubeshelf-2.1/Tubeshelf-2.1.dmg"><img src="images/telecharger.svg" height="40" alt="Télécharger Tubeshelf · Download Tubeshelf"></a><br><sub>24 Mo / MB · macOS 26+ · Puce Apple / Apple chip</sub></p>
+
+<br>
+
+<p><a name="framelo"></a><a href="https://leochevrier.fr/lab/framelo">
+<picture>
+<source media="(max-width: 600px)" srcset="images/apps/framelo.webp">
+<img src="images/apps/framelo-large.webp" width="100%" alt="Framelo">
+</picture>
+</a></p>
+
+<img src="images/fr.svg" height="16" alt="FR"> Dessine ton plan de tournage vu de dessus : décor, caméras, lumières et comédiens, à l’échelle. [En savoir plus](https://leochevrier.fr/lab/framelo)
+
+<img src="images/en.svg" height="16" alt="EN"> Draw your shoot from above: set, cameras, lights and actors, all to scale. [Learn more](https://leochevrier.fr/lab/framelo?lang=en)
+
+<p><a href="https://github.com/leochevrier/le-lab/releases/download/framelo-5.4.1/Framelo-5.4.1.dmg"><img src="images/telecharger.svg" height="40" alt="Télécharger Framelo · Download Framelo"></a><br><sub>21 Mo / MB · macOS 14+ · Puce Apple ou Intel / Apple chip or Intel</sub></p>
+
+<br>
+
+<p><a name="lc-transitions"></a><a href="https://leochevrier.fr/lab/lc-transitions">
+<picture>
+<source media="(max-width: 600px)" srcset="images/apps/lc-transitions.webp">
+<img src="images/apps/lc-transitions-large.webp" width="100%" alt="LC Transitions">
+</picture>
+</a></p>
+
+<img src="images/fr.svg" height="16" alt="FR"> 11 transitions créatives pour donner du rythme à tes montages : zoom, glitch, papier et 3D. [En savoir plus](https://leochevrier.fr/lab/lc-transitions)
+
+<img src="images/en.svg" height="16" alt="EN"> 11 creative transitions to give your edits rhythm: zoom, glitch, paper and 3D. [Learn more](https://leochevrier.fr/lab/lc-transitions?lang=en)
+
+<p><a href="https://github.com/leochevrier/le-lab/releases/download/lc-transitions-2.5/LC-Transitions-2.5.pkg"><img src="images/telecharger.svg" height="40" alt="Télécharger LC Transitions · Download LC Transitions"></a><br><sub>33 Mo / MB · macOS 13+ · Puce Apple / Apple chip · Final Cut Pro</sub></p>
+
+<br>
+
+## La première ouverture · First launch
+
+<img src="images/fr.svg" height="16" alt="FR"> macOS bloque l’application la première fois : c’est normal, elle ne vient pas de l’App Store.
 
 1. Ouvre-la, puis clique sur **Terminé**.
 2. Va dans **Réglages Système › Confidentialité et sécurité**.
-3. Clique sur **Ouvrir quand même**.
+3. Clique sur **Ouvrir quand même**. Ensuite, elle s’ouvre comme les autres.
 
-Ensuite, elle s’ouvre comme les autres.
+<img src="images/en.svg" height="16" alt="EN"> macOS blocks the app the first time. That’s normal: it doesn’t come from the App Store.
 
-## Ce que tu peux faire avec
+1. Open it, then click **Done**.
+2. Go to **System Settings › Privacy & Security**.
+3. Click **Open Anyway**. After that, it opens like any other app.
 
-Tu peux les utiliser gratuitement, pour tes projets personnels et professionnels. Tu ne peux pas les revendre, les modifier ni les remettre en ligne ailleurs : pour les partager, donne plutôt le lien de cette page. Le détail est dans la [licence](LICENCE.md).
+## Ce que tu peux faire avec · What you can do with them
 
-Pour voir mon travail ou m’écrire : **[leochevrier.fr](https://leochevrier.fr)**
+<img src="images/fr.svg" height="16" alt="FR"> Tu peux les utiliser gratuitement, pour tes projets personnels et professionnels. Tu ne peux pas les revendre, les modifier ni les remettre en ligne ailleurs : pour les partager, donne plutôt le lien de cette page. Le détail est dans la [licence](LICENCE.md).
+
+<img src="images/en.svg" height="16" alt="EN"> You can use them for free, for personal and professional projects. You can’t resell them, modify them or upload them elsewhere: to share them, send the link to this page instead. The details are in the [licence](LICENCE.md#licence-english).
+
+## Le reste du Lab · More from the Lab
+
+<img src="images/fr.svg" height="16" alt="FR"> Des sons, des LUT et tout mon travail sont sur **[leochevrier.fr](https://leochevrier.fr/lab)**.
+
+<img src="images/en.svg" height="16" alt="EN"> Sound effects, LUTs and all my work are on **[leochevrier.fr](https://leochevrier.fr/lab?lang=en)**.
