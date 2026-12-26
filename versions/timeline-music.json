@@ -1,11 +1,11 @@
 {
-  "version": "3.7.2",
-  "build": 372,
-  "url": "https://leochevrier.fr/downloads/timeline-music/Timeline-Music-3.7.2.zip",
-  "sha256": "2184eb74e61b0f9d7b8a2e6c33d0d79c67fc3cc6b4104f4edc736811d3043ccf",
-  "download": "https://leochevrier.fr/downloads/timeline-music/Timeline-Music-3.7.2.dmg",
-  "downloadSize": 3331902,
+  "version": "3.8",
+  "build": 380,
+  "url": "https://leochevrier.fr/downloads/timeline-music/Timeline-Music-3.8.zip",
+  "sha256": "f57c3b7b381c346c608e39d6ab3d24db82f514ca5059860746e03449f6ad5d7d",
+  "download": "https://leochevrier.fr/downloads/timeline-music/Timeline-Music-3.8.dmg",
+  "downloadSize": 3340320,
   "minimumSystem": "14.0",
-  "date": "2026-12-24",
+  "date": "2026-12-26",
   "page": "https://leochevrier.fr/lab/timeline-music"
 }

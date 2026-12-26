@@ -20,7 +20,7 @@
 
 <img src="images/en.svg" height="16" alt="EN"> Your music dips when your timeline starts. It comes back up when you stop. [Learn more](https://leochevrier.fr/lab/timeline-music?lang=en)
 
-<p><a href="https://github.com/leochevrier/le-lab/releases/download/timeline-music-3.7.2/Timeline-Music-3.7.2.dmg"><img src="images/telecharger.svg" height="40" alt="Télécharger Timeline Music · Download Timeline Music"></a><br><sub>3 Mo / MB · macOS 14+ · Puce Apple ou Intel / Apple chip or Intel</sub></p>
+<p><a href="https://github.com/leochevrier/le-lab/releases/download/timeline-music-3.8/Timeline-Music-3.8.dmg"><img src="images/telecharger.svg" height="40" alt="Télécharger Timeline Music · Download Timeline Music"></a><br><sub>3 Mo / MB · macOS 14+ · Puce Apple ou Intel / Apple chip or Intel</sub></p>
 
 <br>
 
