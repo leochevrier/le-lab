@@ -1,10 +1,10 @@
 {
-  "version": "4.3",
-  "build": 20,
-  "url": "https://leochevrier.fr/downloads/snip/Snip-4.3.zip",
-  "sha256": "b518bee2a8aa883c1c9e6d3e0a7b0bfb4173567198c6a703482b8f07de9191da",
-  "download": "https://leochevrier.fr/downloads/snip/Snip-4.3.dmg",
-  "downloadSize": 31860438,
+  "version": "4.3.1",
+  "build": 21,
+  "url": "https://leochevrier.fr/downloads/snip/Snip-4.3.1.zip",
+  "sha256": "51ea5770dea77fc7247608b2513b005f89e09282ec30f7a95f4f677e3c829260",
+  "download": "https://leochevrier.fr/downloads/snip/Snip-4.3.1.dmg",
+  "downloadSize": 31734327,
   "minimumSystem": "15.0",
   "date": "2026-12-26",
   "page": "https://leochevrier.fr/lab/snip"
