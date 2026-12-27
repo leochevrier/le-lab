@@ -97,9 +97,9 @@
 
 <img src="images/en.svg" height="16" alt="EN"> Captions animated word by word, in 26 styles, with moving emojis. In DaVinci, you need the Studio version.
 
-<p><a href="https://github.com/leochevrier/le-lab/releases/download/lc-captions-2.0/LC-Captions-2.0.pkg"><img src="images/telecharger.svg" height="40" alt="Télécharger LC Captions, Final Cut Pro · Download LC Captions, Final Cut Pro"></a><br><sub>24 Mo / MB · Final Cut Pro · macOS 14+ · Puce Apple / Apple chip</sub></p>
+<p><b>Final Cut Pro</b><br><a href="https://github.com/leochevrier/le-lab/releases/download/lc-captions-2.0/LC-Captions-2.0.pkg"><img src="images/telecharger.svg" height="40" alt="Télécharger LC Captions, Final Cut Pro · Download LC Captions, Final Cut Pro"></a><br><sub>24 Mo / MB · macOS 14+ · Puce Apple / Apple chip</sub></p>
 
-<p><a href="https://github.com/leochevrier/le-lab/releases/download/lc-captions-davinci-2.0/LC-Captions-DaVinci-2.0.pkg"><img src="images/telecharger.svg" height="40" alt="Télécharger LC Captions, DaVinci Resolve · Download LC Captions, DaVinci Resolve"></a><br><sub>22 Mo / MB · DaVinci Resolve · macOS 14+ · Puce Apple / Apple chip</sub></p>
+<p><b>DaVinci Resolve</b><br><a href="https://github.com/leochevrier/le-lab/releases/download/lc-captions-davinci-2.0/LC-Captions-DaVinci-2.0.pkg"><img src="images/telecharger.svg" height="40" alt="Télécharger LC Captions, DaVinci Resolve · Download LC Captions, DaVinci Resolve"></a><br><sub>22 Mo / MB · macOS 14+ · Puce Apple / Apple chip</sub></p>
 
 <br>
 
